@@ -192,12 +192,5 @@ logging:
 
 ## Links Uteis
 
-- `README.md`
-- `ACTIVERECORD.md`
-- `PACKAGE_ORGANIZATION.md`
-- `PUBLISHING.md`
+- Aplicação exemplo: https://github.com/rfdetoni/WORMDemo
 - Issues: https://github.com/rfdetoni/worm/issues
-
----
-
-Se quiser, no proximo passo eu ja separo esta wiki em multiplas paginas (ex.: `wiki-installation.md`, `wiki-querying.md`, `wiki-joins.md`) para ficar no formato ideal da Wiki do GitHub.
