@@ -61,19 +61,20 @@ E configure credenciais no Maven (`~/.m2/settings.xml`):
 ```
 
 ou utilize o repositório jitpack.io
+
 ```xml
 <repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
 
 <dependency>
-	    <groupId>com.github.rfdetoni</groupId>
-	    <artifactId>worm</artifactId>
-	    <version>Tag</version>
-	</dependency>
+  <groupId>com.github.rfdetoni</groupId>
+  <artifactId>worm</artifactId>
+  <version>Tag</version>
+</dependency>
 ```
 
 ## Primeiros Passos
