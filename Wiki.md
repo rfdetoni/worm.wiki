@@ -61,7 +61,7 @@ E configure credenciais no Maven (`~/.m2/settings.xml`):
 ```
 
 ou utilize o repositório jitpack.io
-```
+```xml
 <repositories>
 		<repository>
 		    <id>jitpack.io</id>
