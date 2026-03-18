@@ -60,6 +60,22 @@ E configure credenciais no Maven (`~/.m2/settings.xml`):
 </settings>
 ```
 
+ou utilize o repositório jitpack.io
+```
+<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+
+<dependency>
+	    <groupId>com.github.rfdetoni</groupId>
+	    <artifactId>worm</artifactId>
+	    <version>Tag</version>
+	</dependency>
+```
+
 ## Primeiros Passos
 
 1. Anote a entidade com `@DbTable`, `@DbId` e `@DbColumn`.
