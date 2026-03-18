@@ -9,6 +9,3 @@
 ## Docs do repositorio
 
 - [README](README.md)
-- [ActiveRecord](ACTIVERECORD.md)
-- [Publishing](PUBLISHING.md)
-
